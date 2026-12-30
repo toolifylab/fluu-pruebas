@@ -26,6 +26,9 @@ window.FLUU_CONFIG = {
 
   // 4) Dirección de tu página de planes (botón "Ver planes")
   planesUrl: 'https://toolifylab.github.io/',
-  workerUrl: 'https://toolifylab-pagos.toolifylab26.workers.dev/'
+  workerUrl: 'https://toolifylab-pagos.toolifylab26.workers.dev/',
+  
+  // 5) Clave pública de notificaciones (Firebase → Cloud Messaging → Certificados push web)
+  vapidKey: 'BJRXkz-5pdB24ykXPLAQMNTcO5wz6YC9RoTc0Qs_vuYGMA-1Jw_sgxeU_LC7IkdbEUnMThMORrCIkJmgdamCrNA'
 
 };
